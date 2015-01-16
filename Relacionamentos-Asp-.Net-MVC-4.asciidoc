@@ -6,7 +6,8 @@ Dropdown usando Helper Asp .Net MVC
 
 +@Html.DropDownListFor(model => model.Autor.autor_id, (SelectList)ViewBag.Autores, "Selecione um autor")+
 
-------
+------------
+
 Na classe domínio Autor
 
 O campo autor_id é chave estrangeira em Livro
@@ -14,7 +15,8 @@ O campo autor_id é chave estrangeira em Livro
 // Um autor possui muitos livros.
 +public ICollection<Livro> Livros { get; set; }+
 
-------
+------------
+
 Na classe domínio Livro
 
 // Todo livro possui um autor
