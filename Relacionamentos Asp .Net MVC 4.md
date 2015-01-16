@@ -4,7 +4,7 @@ Como se apresentar na view
 
 Dropdown usando Helper Asp .Net MVC
 
-`@Html.DropDownListFor(model => model.Autor.autor_id, (SelectList)ViewBag.Autores, "Selecione um autor")`
+> `@Html.DropDownListFor(model => model.Autor.autor_id, (SelectList)ViewBag.Autores, "Selecione um autor")`
 
 ***
 
@@ -14,7 +14,7 @@ O campo autor_id é chave estrangeira em Livro
 
 // Um autor possui muitos livros.
 
-`public ICollection<Livro> Livros { get; set; }`
+> `public ICollection<Livro> Livros { get; set; }`
 
 ***
 
