@@ -13,6 +13,7 @@ Na classe domínio Autor
 O campo autor_id é chave estrangeira em Livro
 
 // Um autor possui muitos livros.
+
 `public ICollection<Livro> Livros { get; set; }`
 
 ***
@@ -20,6 +21,7 @@ O campo autor_id é chave estrangeira em Livro
 Na classe domínio Livro
 
 // Todo livro possui um autor
+
 `[Display(Name = "Autor")]`
 `[Required(ErrorMessage = "Selecione um autor.")]`
 `public Autor Autor { get; set; }`
