@@ -22,7 +22,7 @@ O campo autor_id é chave estrangeira em Livro
 
 // Todo livro possui um autor
 
-`[Display(Name = "Autor")]`
-`[Required(ErrorMessage = "Selecione um autor.")]`
+`[Display(Name = "Autor")]
+[Required(ErrorMessage = "Selecione um autor.")]`
 `public Autor Autor { get; set; }`
 `public virtual ICollection<Autor> Autores { get; set; }`
